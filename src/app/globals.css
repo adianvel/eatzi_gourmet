@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #071310;
+  --foreground: #fbf7ef;
+  --muted: #d8cdbd;
+  --accent: #f2b84b;
+  --deep-green: #0b211b;
+  --sage: #9eafa4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-deep-green: var(--deep-green);
+  --color-sage: var(--sage);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-nav: var(--font-nav);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(242, 184, 75, 0.35);
+  color: var(--foreground);
+}
