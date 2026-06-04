@@ -13,6 +13,7 @@
 # testing
 /coverage
 /.verification/
+/session.md
 
 # next.js
 /.next/
